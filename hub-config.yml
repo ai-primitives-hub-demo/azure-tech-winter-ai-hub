@@ -1,0 +1,21 @@
+version: 1.0.0
+metadata:
+  name: Azure Tech Winter Hub
+  description: Public TypeScript API development starter
+  maintainer: ai-primitives-hub-demo
+  updatedAt: '2026-12-01T00:00:00Z'
+sources:
+  - id: winter-collections
+    type: github
+    url: https://github.com/ai-primitives-hub-demo/azure-tech-winter-ai-collections
+    enabled: true
+    priority: 100
+profiles:
+  - id: api-developer
+    name: API Developer
+    description: One reviewed starter for a new API developer
+    bundles:
+      - id: ai-primitives-hub-demo-azure-tech-winter-ai-collections-winter-api
+        version: 1.0.0
+        source: winter-collections
+        required: true
